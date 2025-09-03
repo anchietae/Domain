@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> # [The `HEAD` on GitHub is now out of sync with the `master` branch, please check out the new repository as this won't be updated anymore](https://gitlab.com/anchietae/Sebestyen-Chatbot)
+
 # Domain - OpenAI-Compatible Discord Chatbot
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
